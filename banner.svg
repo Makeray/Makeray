@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+<rect width="1200" height="300" rx="24" fill="#000"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+<text x="64" y="128" font-size="58" font-weight="800" fill="#fff" letter-spacing="-1">Dmitry Usenko</text>
+<text x="66" y="176" font-size="25" font-weight="500" fill="#aaa">Senior UX / Product Designer — I design it and build it</text>
+<text x="66" y="216" font-size="19" font-weight="500" fill="#666">Enterprise fintech &amp; insurance · Bratislava</text>
+</g>
+<g transform="translate(1010,70) scale(0.8)" stroke="#fff" fill="#fff">
+<rect x="38" y="34" width="124" height="148" rx="14" fill="none" stroke-width="13"/>
+<rect x="70" y="16" width="60" height="32" rx="10" stroke="none"/>
+<circle cx="100" cy="30" r="8" fill="#000" stroke="none"/>
+<line x1="62" y1="88" x2="138" y2="88" stroke-width="11"/>
+<rect x="56" y="71" width="12" height="34" rx="5" stroke="none"/>
+<rect x="70" y="64" width="12" height="48" rx="5" stroke="none"/>
+<rect x="118" y="64" width="12" height="48" rx="5" stroke="none"/>
+<rect x="132" y="71" width="12" height="34" rx="5" stroke="none"/>
+<line x1="58" y1="132" x2="96" y2="132" stroke-width="11" stroke-linecap="round"/>
+<line x1="58" y1="156" x2="86" y2="156" stroke-width="11" stroke-linecap="round"/>
+<polyline points="112,146 126,160 148,130" fill="none" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
