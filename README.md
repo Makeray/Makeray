@@ -6,11 +6,12 @@ Six years designing enterprise fintech and insurance products, five years in pro
 
 ### Selected builds
 
-| Project | What it is |
-|---|---|
-| **[Gym Diary](https://github.com/Makeray/gym-diary)** | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). |
-| **[Reteller](https://github.com/Makeray/reteller)** | Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers. |
-| **[Clear Days](https://github.com/Makeray/Soberapp)** | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. |
+<table>
+<tr><th width="180" align="left">Project</th><th align="left">What it is</th></tr>
+<tr><td><a href="https://github.com/Makeray/gym-diary"><b>Gym Diary</b></a></td><td>Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in).</td></tr>
+<tr><td><a href="https://github.com/Makeray/reteller"><b>Reteller</b></a></td><td>Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers.</td></tr>
+<tr><td><a href="https://github.com/Makeray/Soberapp"><b>Clear Days</b></a></td><td>Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync.</td></tr>
+</table>
 
 ### Toolbox
 
