@@ -9,6 +9,7 @@ Six years designing enterprise fintech and insurance products, five years in pro
 | Project | What it is |
 |---|---|
 | **[Gym Diary](https://github.com/Makeray/gym-diary)** | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). |
+| **[Reteller](https://github.com/Makeray/reteller)** | Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers. |
 | **[Clear Days](https://github.com/Makeray/Soberapp)** | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. |
 
 ### Toolbox
