@@ -10,7 +10,6 @@ Six years designing enterprise fintech and insurance products, five years in pro
 |---|---|
 | **[Gym Diary](https://github.com/Makeray/gym-diary)** | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). |
 | **[Clear Days](https://github.com/Makeray/Soberapp)** | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. |
-| **[Bookconverter](https://github.com/Makeray/Bookconverter)** · **[epub-scribe-wizard](https://github.com/Makeray/epub-scribe-wizard)** | Small tools for turning text into clean epub/fb2 e-books. |
 
 ### Toolbox
 
