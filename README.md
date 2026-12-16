@@ -1,16 +1,15 @@
-## Hi there 👋
+# Dmitry Usenko
 
-<!--
-**Makeray/Makeray** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior UX / Product Designer based in Bratislava. Six years designing enterprise fintech and insurance products, five years in product management before that. I design systems people use at work all day, and I build my own tools on the side.
 
-Here are some ideas to get you started:
+### What I build here
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[Gym Diary](https://github.com/Makeray/workout3)** — a personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history, offline-first with cloud sync (Supabase + Google sign-in), installable PWA.
+- **[Soberapp](https://github.com/Makeray/Soberapp)** — sobriety tracker with a calendar view and AI-generated insights. React + TypeScript.
+- **[Bookconverter](https://github.com/Makeray/Bookconverter)** and **[epub-scribe-wizard](https://github.com/Makeray/epub-scribe-wizard)** — small tools for turning text into clean epub/fb2 e-books.
+
+### Toolbox
+
+Figma · FigJam · Design systems · Prototyping in code · React · TypeScript · Supabase · Vercel
+
+[LinkedIn](https://www.linkedin.com/in/dmitry-usenko/)
