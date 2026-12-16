@@ -9,7 +9,7 @@ Six years designing enterprise fintech and insurance products, five years in pro
 | Project | What it is |
 |---|---|
 | **[Gym Diary](https://github.com/Makeray/gym-diary)** | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). |
-| **[Soberapp](https://github.com/Makeray/Soberapp)** | Sobriety tracker with a calendar view and AI-generated insights. React + TypeScript. |
+|  Sobriety tracker with a calendar view and AI-generated insights. React + TypeScript. | Sobriety tracker with a calendar view and AI-generated insights. React + TypeScript. |
 | **[Bookconverter](https://github.com/Makeray/Bookconverter)** · **[epub-scribe-wizard](https://github.com/Makeray/epub-scribe-wizard)** | Small tools for turning text into clean epub/fb2 e-books. |
 
 ### Toolbox
