@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.svg" alt="Dmitry Usenko — Senior UX / Product Designer" width="100%">
+  <img src="banner-clean.svg" alt="Dmitry Usenko — Senior UX / Product Designer" width="100%">
 </div>
 
 Six years designing enterprise fintech and insurance products, five years in product management before that. I design systems people use at work all day, and I build my own tools on the side — usually because the existing ones annoyed me.

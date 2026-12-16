@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300">
+<rect width="1200" height="300" rx="24" fill="#000"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', sans-serif">
+<text x="64" y="128" font-size="58" font-weight="800" fill="#fff" letter-spacing="-1">Dmitry Usenko</text>
+<text x="66" y="176" font-size="25" font-weight="500" fill="#aaa">Senior UX / Product Designer — I design it and build it</text>
+<text x="66" y="216" font-size="19" font-weight="500" fill="#666">Enterprise fintech &amp; insurance · Bratislava</text>
+</g>
+</svg>
