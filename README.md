@@ -10,9 +10,9 @@ Six years designing enterprise fintech and insurance products, five years in pro
 
 | Project | What it is | Live |
 |---|---|---|
-| [Gym Diary](https://github.com/Makeray/gym-diary) | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). | [workout3-xi.vercel.app](https://workout3-xi.vercel.app) |
-| [Clear Days](https://github.com/Makeray/Soberapp) | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. | [soberapp-sable.vercel.app](https://soberapp-sable.vercel.app) |
-| [Reteller](https://github.com/Makeray/reteller) | Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers. Bring your own API key. | [reteller-delta.vercel.app](https://reteller-delta.vercel.app) |
+| [Gym&nbsp;Diary](https://github.com/Makeray/gym-diary) | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). | [Live ↗](https://workout3-xi.vercel.app) |
+| [Clear&nbsp;Days](https://github.com/Makeray/Soberapp) | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. | [Live ↗](https://soberapp-sable.vercel.app) |
+| [Reteller](https://github.com/Makeray/reteller) | Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers. Bring your own API key. | [Live ↗](https://reteller-delta.vercel.app) |
 
 ### Toolbox
 
