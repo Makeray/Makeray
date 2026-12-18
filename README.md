@@ -2,16 +2,17 @@
   <img src="banner-clean.svg" alt="Dmitry Usenko — Senior UX / Product Designer" width="100%">
 </div>
 
+**Senior UX / Product Designer** · Bratislava, Slovakia · [Portfolio](https://portfolio-roan-theta-68.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dmitry-usenko/)
+
 Six years designing enterprise fintech and insurance products, five years in product management before that. I design systems people use at work all day, and I build my own tools on the side — usually because the existing ones annoyed me.
 
 ### Selected builds
 
-<table>
-<tr><th width="180" align="left">Project</th><th align="left">What it is</th></tr>
-<tr><td><a href="https://github.com/Makeray/gym-diary"><b>Gym Diary</b></a></td><td>Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in).</td></tr>
-<tr><td><a href="https://github.com/Makeray/reteller"><b>Reteller</b></a></td><td>Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers.</td></tr>
-<tr><td><a href="https://github.com/Makeray/Soberapp"><b>Clear Days</b></a></td><td>Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync.</td></tr>
-</table>
+| Project | What it is | Live |
+|---|---|---|
+| [Gym Diary](https://github.com/Makeray/gym-diary) | Personal workout tracker I actually use: A/B routines, exercise variations, machine photos, progress history. Offline-first PWA with cloud sync (Supabase + Google sign-in). | [workout3-xi.vercel.app](https://workout3-xi.vercel.app) |
+| [Clear Days](https://github.com/Makeray/Soberapp) | Sobriety tracker: mark sober and drinking days, streaks, yearly heatmap. Offline-first PWA with cloud sync. | [soberapp-sable.vercel.app](https://soberapp-sable.vercel.app) |
+| [Reteller](https://github.com/Makeray/reteller) | Book reteller: epub/fb2 in, detailed retelling out as a new epub. Configurable detail, style and spoilers. Bring your own API key. | [reteller-delta.vercel.app](https://reteller-delta.vercel.app) |
 
 ### Toolbox
 
@@ -22,4 +23,6 @@ Six years designing enterprise fintech and insurance products, five years in pro
 ![Supabase](https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-[LinkedIn](https://www.linkedin.com/in/dmitry-usenko/)
+---
+
+[Portfolio](https://portfolio-roan-theta-68.vercel.app) · [LinkedIn](https://www.linkedin.com/in/dmitry-usenko/)
